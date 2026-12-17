@@ -11,7 +11,7 @@ storytelling work, with a working contact form.
 - **Rhythm Journal** — privacy-first iOS journaling app, [live on the App Store](https://apps.apple.com/ca/app/rhythm-journal/id6794914551)
 - **Hyremot** — AI resume analysis and job-matching platform, in beta on web, iOS, and Android
 - **Snap & Shop** — camera-based product recognition app for [iOS](https://github.com/melakunet/snap-shop) and [Android](https://github.com/melakunet/SnapShop)
-- **InvoiceElite** — invoicing platform for freelancers and small businesses
+- **Hyremo Bill** — invoicing platform for freelancers and small businesses
 
 ## Built with
 

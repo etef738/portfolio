@@ -13,12 +13,15 @@ storytelling work, with a working contact form.
 - **Hyremo AI** — AI phone and chat receptionist for small businesses, [hyremo.ai](https://hyremo.ai/)
 - **Hyremot** — AI job matching and interview practice on web, iOS and Android, [hyremot.com](https://hyremot.com/)
 - **Rhythm Journal** — privacy-first iOS journaling app, [live on the App Store](https://apps.apple.com/ca/app/rhythm-journal/id6794914551)
+- **Hyremo Studio** — AI content and social studio, [hyremo.pro](https://www.hyremo.pro/)
 - **Hyremo Bill** — invoicing for freelancers and small businesses, [hyremo.app](https://hyremo.app/)
+- **HeartScene** (beta) — AI characters, games and conversation practice for adults, [heartscene.netlify.app](https://heartscene.netlify.app/)
 
-**Client websites**
+**Websites & client work**
 
-- **Damot Auto Corporation** — [damotauto.ca](https://damotauto.ca/)
-- **BARKAN B LTD** — [barkanbltd.ca](https://barkanbltd.ca/)
+- **Melaku Digital Inc.** — company website with an AI chat assistant, [melakudigitalinc.com](https://melakudigitalinc.com/) · [code](https://github.com/etef738/MelakuDigitalInc)
+- **Damot Auto Corporation** — [damotauto.ca](https://damotauto.ca/) · [code](https://github.com/etef738/Damot-Auto)
+- **BARKAN B LTD** — [barkanbltd.ca](https://barkanbltd.ca/) · [code](https://github.com/Melakudigital/barkanbltd)
 
 **School projects (triOS College)**
 

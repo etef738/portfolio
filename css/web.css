@@ -1169,3 +1169,290 @@ textarea:focus-visible {
 .sub-header {
   margin-bottom: var(--space-4, 16px);
 }
+
+/* Project groups — Dec 2026 */
+.project-group-title {
+  font-family: "Playfair Display", serif;
+  color: var(--gold);
+  font-size: 1.35rem;
+  margin: var(--space-6, 32px) 0 var(--space-4, 16px);
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.project-group-title:first-of-type {
+  margin-top: 0;
+}
+
+/* ===================================
+   PROJECT CARDS v2 — Dec 2026
+   =================================== */
+.project-group-title i {
+  font-size: 1rem;
+  margin-right: 8px;
+  opacity: 0.85;
+}
+
+.pgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 28px;
+  margin-bottom: 8px;
+}
+
+.pcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #1c1c22 0%, #141418 100%);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.pcard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.65);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(212, 175, 55, 0.25), 0 0 40px rgba(212, 175, 55, 0.12);
+}
+
+.pcard-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #0d0d10;
+}
+
+.pcard-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 55%, rgba(20, 20, 24, 0.95) 100%);
+  pointer-events: none;
+}
+
+.pcard-shot {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s ease;
+}
+
+.pcard:hover .pcard-shot {
+  transform: scale(1.06);
+}
+
+.pcard-media--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(212, 175, 55, 0.22), transparent 55%),
+    radial-gradient(circle at 80% 90%, rgba(70, 110, 255, 0.18), transparent 50%),
+    #111116;
+}
+
+.pcard-bigicon {
+  width: 42%;
+  max-width: 150px;
+  border-radius: 28px;
+  filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.55));
+  transition: transform 0.5s ease;
+}
+
+.pcard-bigicon-i {
+  font-size: 5rem;
+  color: var(--gold);
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.5));
+  transition: transform 0.5s ease;
+}
+
+.pcard:hover .pcard-bigicon,
+.pcard:hover .pcard-bigicon-i {
+  transform: scale(1.08) rotate(-3deg);
+}
+
+.pcard-status {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(10, 10, 14, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.pcard-status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.pcard-status.live::before {
+  background: #2ecc71;
+  box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7);
+  animation: livePulse 2s infinite;
+}
+
+.pcard-status.beta::before { background: #f5a623; }
+.pcard-status.client::before { background: #4c8dff; }
+.pcard-status.school::before { background: var(--gold); }
+
+@keyframes livePulse {
+  0% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.65); }
+  70% { box-shadow: 0 0 0 8px rgba(46, 204, 113, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+}
+
+.pcard-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 22px 22px;
+}
+
+.pcard-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: -30px;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 14px;
+}
+
+.pcard-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #fff;
+  border: 3px solid #141418;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.pcard-head h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  color: #fff;
+  line-height: 1.15;
+  margin: 18px 0 2px;
+}
+
+.pcard-media--icon + .pcard-body .pcard-head {
+  margin-top: 0;
+  padding-top: 18px;
+}
+
+.pcard-media--icon + .pcard-body .pcard-head h3 {
+  margin-top: 0;
+}
+
+.pcard-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.pcard-desc {
+  color: #d8d8de;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.pcard-highlight {
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #b9b9c2;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: rgba(212, 175, 55, 0.06);
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 14px;
+}
+
+.pcard-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0 0 18px;
+}
+
+.pcard-tags li {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #e9d48a;
+  background: rgba(212, 175, 55, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.pcard-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.pbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--gold);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.pbtn i {
+  font-size: 0.78rem;
+}
+
+.pbtn:hover {
+  background: rgba(212, 175, 55, 0.14);
+  transform: translateY(-1px);
+}
+
+.pbtn-primary {
+  color: #111;
+  background: linear-gradient(135deg, #f0d277, #d4af37);
+  border-color: transparent;
+}
+
+.pbtn-primary:hover {
+  background: linear-gradient(135deg, #f6dd8c, #e0bb45);
+  color: #111;
+}
+
+@media (max-width: 480px) {
+  .pgrid { grid-template-columns: 1fr; gap: 22px; }
+  .pcard-body { padding: 0 18px 18px; }
+}

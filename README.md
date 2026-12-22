@@ -1,6 +1,8 @@
 # Etefworkie Melaku — Portfolio
 
-**Live site:** https://etef738.github.io/portfolio/
+**Live site:** https://etef738.github.io/portfolio/  
+**LinkedIn:** https://www.linkedin.com/in/etefworkie-melaku-a902a7146/  
+**GitHub:** https://github.com/melakunet
 
 Personal portfolio of **Etefworkie Melaku**, a full-stack, mobile and AI application developer.
 It showcases published and in-progress apps, technical skills, experience, and
@@ -14,7 +16,7 @@ storytelling work, with a working contact form.
 - **Hyremot** — AI job matching and interview practice on web, iOS and Android, [hyremot.com](https://hyremot.com/)
 - **Rhythm Journal** — privacy-first iOS journaling app, [live on the App Store](https://apps.apple.com/ca/app/rhythm-journal/id6794914551)
 - **Hyremo Studio** — AI content and social studio, [hyremo.pro](https://www.hyremo.pro/)
-- **Hyremo Bill** — invoicing for freelancers and small businesses, [hyremo.app](https://hyremo.app/)
+- **Hyremo Bill** — invoicing for freelancers and small businesses, [hyremo.app](https://hyremo.app/) · [code](https://github.com/etef738/Hyremo_bill)
 - **HeartScene** (beta) — AI characters, games and conversation practice for adults, [heartscene.netlify.app](https://heartscene.netlify.app/)
 
 **Websites & client work**
